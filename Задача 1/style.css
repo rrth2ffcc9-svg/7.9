@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px 40px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.button {
+    padding: 0.9rem 1.4rem;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.add-btn {
+    background: #0f9d3a;
+}
+
+.search-btn {
+    background: #0b3fd0;
+}
+
+.book-list {
+    max-width: 600px;
+    list-style: none;
+    counter-reset: book;
+}
+
+.book-item {
+    counter-increment: book;
+    padding: 0.6rem 0;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    transition: background 0.3s, padding 0.3s;
+}
+
+.book-item::before {
+    content: counter(book) ") ";
+}
+
+.book-item.found {
+    padding: 0.9rem 0.9rem;
+    background: #ffff00;
+}

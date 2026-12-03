@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px 50px;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 2rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.button {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.add-btn {
+    background: #43a047;
+}
+
+.filter-btn {
+    background: #dd6e2c;
+}
+
+.height-list {
+    list-style: none;
+    counter-reset: height;
+}
+
+.height-item {
+    counter-increment: height;
+    padding: 0.6rem 0.4rem;
+    font-size: 1.6rem;
+}
+
+.height-item::before {
+    content: counter(height) ") ";
+}
